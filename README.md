@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Hazem Hany 👋
+# Hi, I'm Hazem Hany Mohamed 👋
 
 ### DATA ANALYST · ECONOMICS · BUSINESS INTELLIGENCE
 
