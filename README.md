@@ -13,23 +13,16 @@ Transforming data into clear insights for business and economic decisions.
 
 ## 👨‍💻 About me
 
-I'm a Data Analyst with an academic background in Economics, Statistics and Econometrics. I work across the full analytical workflow — from collecting, cleaning and modeling data to exploratory analysis, interactive reporting and communicating business insights.
+I'm a Data Analyst with a background in Economics. My projects turn business, economic and public-policy data into clear insights.
 
-## ⚡ Technical toolkit
+## 🛠 Technical stack
 
-| Area | Tools & skills |
+| Area | Tools & libraries |
 | :--- | :--- |
-| **Python & data analysis** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white) ![Jupyter Notebook](https://img.shields.io/badge/Jupyter%20Notebook-F37626?style=flat-square&logo=jupyter&logoColor=white) ![Seaborn](https://img.shields.io/badge/Seaborn-4679A3?style=flat-square) ![Matplotlib](https://img.shields.io/badge/Matplotlib-326B9C?style=flat-square) · Web scraping, data cleaning, EDA |
-| **Microsoft Excel** | ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white) · Power Query, Power Pivot, DAX, PivotTables, advanced formulas, data modeling and dashboard design |
-| **Power BI** | ![Power BI](https://img.shields.io/badge/Power%20BI-C4990B?style=flat-square&logo=powerbi&logoColor=white) · Power Query, DAX measures, data modeling and relationships, KPI reporting and interactive dashboards |
-| **SQL Server & database design** | ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square) · T-SQL, relational database design, ERD, schema mapping, joins, CTEs and aggregations |
-| **R / RStudio** | ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white) ![RStudio](https://img.shields.io/badge/RStudio-75AADB?style=flat-square&logo=rstudio&logoColor=white) · Academic econometrics, regression analysis and model diagnostics |
-| **Statistics** | Descriptive and inferential statistics, hypothesis testing, correlation analysis and statistical interpretation |
-| **Analytical workflow** | Data preparation, exploratory analysis, feature engineering, visualization, reporting and data storytelling |
-
-## 🤝 Soft skills
-
-Analytical & critical thinking · Problem solving · Attention to detail · Communication · Data storytelling
+| **Python & libraries** | ![Python](https://img.shields.io/badge/Python-23766F?style=flat-square) ![Pandas](https://img.shields.io/badge/Pandas-23766F?style=flat-square) ![NumPy](https://img.shields.io/badge/NumPy-23766F?style=flat-square) ![Plotly](https://img.shields.io/badge/Plotly-23766F?style=flat-square) ![Seaborn](https://img.shields.io/badge/Seaborn-23766F?style=flat-square) ![Matplotlib](https://img.shields.io/badge/Matplotlib-23766F?style=flat-square) ![Jupyter Notebook](https://img.shields.io/badge/Jupyter%20Notebook-23766F?style=flat-square) |
+| **Excel & Power BI** | ![Microsoft Excel](https://img.shields.io/badge/Microsoft%20Excel-23766F?style=flat-square) ![Power Query](https://img.shields.io/badge/Power%20Query-23766F?style=flat-square) ![Power Pivot](https://img.shields.io/badge/Power%20Pivot-23766F?style=flat-square) ![DAX](https://img.shields.io/badge/DAX-23766F?style=flat-square) ![Power BI](https://img.shields.io/badge/Power%20BI-23766F?style=flat-square) |
+| **Databases** | ![SQL Server](https://img.shields.io/badge/SQL%20Server-23766F?style=flat-square) ![T-SQL](https://img.shields.io/badge/T--SQL-23766F?style=flat-square) |
+| **R ecosystem** | ![R](https://img.shields.io/badge/R-23766F?style=flat-square) ![RStudio](https://img.shields.io/badge/RStudio-23766F?style=flat-square) |
 
 ## 🚀 Featured work
 
