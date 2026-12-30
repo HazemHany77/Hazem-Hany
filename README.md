@@ -33,7 +33,7 @@ I'm a Data Analyst with a background in Economics. My projects turn business, ec
 <br><b><a href="https://hazemhany77.github.io/Portfolio/cases/customer-behavior.html">Customer Behavior &amp; Segmentation</a></b><br>Python · Marketing analytics
 </td>
 <td width="50%" valign="top">
-<a href="https://hazemhany77.github.io/Portfolio/cases/global-economics.html"><img src="https://raw.githubusercontent.com/HazemHany77/Portfolio/main/docs/assets/covers/selected-global-economics.webp" alt="World map illustrating global economic indicators" width="100%"></a>
+<a href="https://hazemhany77.github.io/Portfolio/cases/global-economics.html"><img src="https://raw.githubusercontent.com/HazemHany77/Portfolio/main/docs/assets/covers/preferred-global-economics.webp" alt="Original global economic indicators choropleth map" width="100%"></a>
 <br><b><a href="https://hazemhany77.github.io/Portfolio/cases/global-economics.html">Global Economic Indicators</a></b><br>Python · Economic analysis
 </td>
 </tr>
@@ -74,17 +74,17 @@ I'm a Data Analyst with a background in Economics. My projects turn business, ec
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://hazemhany77.github.io/Portfolio/cases/hr-data.html"><img src="https://raw.githubusercontent.com/HazemHany77/Portfolio/main/docs/assets/covers/selected-hr-data.webp" alt="HR Data Analytics with Python" width="100%"></a>
+<a href="https://hazemhany77.github.io/Portfolio/cases/hr-data.html"><img src="https://raw.githubusercontent.com/HazemHany77/Portfolio/main/docs/assets/covers/hr-no-people.webp" alt="Illustrative empty office desk with HR analytics charts" width="100%"></a>
 <br><b><a href="https://hazemhany77.github.io/Portfolio/cases/hr-data.html">HR Data Analysis</a></b><br>Python · People analytics
 </td>
 <td width="50%" valign="top">
-<a href="https://hazemhany77.github.io/Portfolio/cases/london-housing.html"><img src="https://raw.githubusercontent.com/HazemHany77/Portfolio/main/docs/assets/covers/selected-london-housing.webp" alt="Panoramic view of London housing and its skyline" width="100%"></a>
+<a href="https://hazemhany77.github.io/Portfolio/cases/london-housing.html"><img src="https://raw.githubusercontent.com/HazemHany77/Portfolio/main/docs/assets/covers/topic-london-housing.webp" alt="London residential townhouses and apartments" width="100%"></a>
 <br><b><a href="https://hazemhany77.github.io/Portfolio/cases/london-housing.html">London Housing</a></b><br>Python · Real estate analytics
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://hazemhany77.github.io/Portfolio/cases/used-cars.html"><img src="https://raw.githubusercontent.com/HazemHany77/Portfolio/main/docs/assets/covers/selected-used-cars.webp" alt="Close-up of parked used cars" width="100%"></a>
+<a href="https://hazemhany77.github.io/Portfolio/cases/used-cars.html"><img src="https://raw.githubusercontent.com/HazemHany77/Portfolio/main/docs/assets/covers/topic-used-cars.webp" alt="Used cars at a dealership" width="100%"></a>
 <br><b><a href="https://hazemhany77.github.io/Portfolio/cases/used-cars.html">Used Cars</a></b><br>Python · Market analytics
 </td>
 <td width="50%" valign="top">
