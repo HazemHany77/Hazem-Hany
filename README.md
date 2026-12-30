@@ -28,36 +28,71 @@ I'm a Data Analyst with a background in Economics. My projects turn business, ec
 
 <table>
 <tr>
-<td width="50%">
-<a href="https://hazemhany77.github.io/Portfolio/cases/customer-behavior.html"><img src="https://raw.githubusercontent.com/HazemHany77/Data-analysis-projects/main/Python/customer-behavior/screenshots/presentation-cover.png" alt="Customer Behavior &amp; Segmentation" width="100%"></a>
-<br><b><a href="https://hazemhany77.github.io/Portfolio/cases/customer-behavior.html">Customer Behavior &amp; Segmentation</a></b><br>Python · Marketing &amp; RFM analysis
+<td width="50%" valign="top">
+<a href="https://hazemhany77.github.io/Portfolio/cases/customer-behavior.html"><img src="https://raw.githubusercontent.com/HazemHany77/Portfolio/main/docs/assets/covers/customer-segmentation.png" alt="Original Customer Personality Analysis presentation cover" width="100%"></a>
+<br><b><a href="https://hazemhany77.github.io/Portfolio/cases/customer-behavior.html">Customer Behavior &amp; Segmentation</a></b><br>Python · Marketing analytics
 </td>
-<td width="50%">
-<a href="https://hazemhany77.github.io/Portfolio/cases/global-economics.html"><img src="https://raw.githubusercontent.com/HazemHany77/Portfolio/main/docs/assets/covers/global-economics.png" alt="Global Economic Indicators" width="100%"></a>
-<br><b><a href="https://hazemhany77.github.io/Portfolio/cases/global-economics.html">Global Economic Indicators</a></b><br>Python · Macroeconomic analysis
+<td width="50%" valign="top">
+<a href="https://hazemhany77.github.io/Portfolio/cases/global-economics.html"><img src="https://raw.githubusercontent.com/HazemHany77/Portfolio/main/docs/assets/covers/selected-global-economics.webp" alt="World map illustrating global economic indicators" width="100%"></a>
+<br><b><a href="https://hazemhany77.github.io/Portfolio/cases/global-economics.html">Global Economic Indicators</a></b><br>Python · Economic analysis
 </td>
 </tr>
 <tr>
-<td width="50%">
-<a href="https://hazemhany77.github.io/Portfolio/cases/gun-violence.html"><img src="https://raw.githubusercontent.com/HazemHany77/Data-analysis-projects/main/Excel/gun-violence/screenshots/overview.webp" alt="U.S. Gun Violence Analysis" width="100%"></a>
-<br><b><a href="https://hazemhany77.github.io/Portfolio/cases/gun-violence.html">U.S. Gun Violence Analysis</a></b><br>Excel · Public policy analytics
+<td width="50%" valign="top">
+<a href="https://hazemhany77.github.io/Portfolio/cases/gun-violence.html"><img src="https://raw.githubusercontent.com/HazemHany77/Data-analysis-projects/main/Excel/gun-violence/screenshots/overview.webp" alt="U.S. Gun Violence Analysis (2013–2018) preview" width="100%"></a>
+<br><b><a href="https://hazemhany77.github.io/Portfolio/cases/gun-violence.html">U.S. Gun Violence Analysis (2013–2018)</a></b><br>Excel · Public policy analytics
 </td>
-<td width="50%">
-<a href="https://hazemhany77.github.io/Portfolio/cases/abasim-business.html"><img src="https://raw.githubusercontent.com/HazemHany77/Data-analysis-projects/main/SQL/abasim-business/screenshots/erd.png" alt="Real-World Business Database" width="100%"></a>
-<br><b><a href="https://hazemhany77.github.io/Portfolio/cases/abasim-business.html">Real-World Business Database</a></b><br>SQL Server · Relational database design
+<td width="50%" valign="top">
+<a href="https://hazemhany77.github.io/Portfolio/cases/abasim-business.html"><img src="https://raw.githubusercontent.com/HazemHany77/Data-analysis-projects/main/SQL/abasim-business/screenshots/erd.png" alt="Real-World Business Database preview" width="100%"></a>
+<br><b><a href="https://hazemhany77.github.io/Portfolio/cases/abasim-business.html">Real-World Business Database</a></b><br>SQL · Database design &amp; business operations
 </td>
 </tr>
 </table>
 
 ### 🔍 More projects
 
-| Python | Excel & Power BI |
-| --- | --- |
-| [Brazilian E-commerce Analysis](https://hazemhany77.github.io/Portfolio/cases/brazilian-ecommerce.html) | [African Financial Crises](https://hazemhany77.github.io/Portfolio/cases/african-crises.html) |
-| [London Housing](https://hazemhany77.github.io/Portfolio/cases/london-housing.html) | [Olympics](https://hazemhany77.github.io/Portfolio/cases/olympics.html) |
-| [HR Data Analysis](https://hazemhany77.github.io/Portfolio/cases/hr-data.html) | [Sales & Profitability](https://hazemhany77.github.io/Portfolio/cases/sales-profitability.html) |
-| [Used Cars](https://hazemhany77.github.io/Portfolio/cases/used-cars.html) | |
-| [War Economies](https://hazemhany77.github.io/Portfolio/cases/war-economies.html) | |
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://hazemhany77.github.io/Portfolio/cases/sales-profitability.html"><img src="https://raw.githubusercontent.com/HazemHany77/Data-analysis-projects/main/Power-BI/sales-profitability/screenshots/overview.png" alt="Sales &amp; Profitability Analysis preview" width="100%"></a>
+<br><b><a href="https://hazemhany77.github.io/Portfolio/cases/sales-profitability.html">Sales &amp; Profitability Analysis</a></b><br>Power BI · Business intelligence
+</td>
+<td width="50%" valign="top">
+<a href="https://hazemhany77.github.io/Portfolio/cases/brazilian-ecommerce.html"><img src="https://raw.githubusercontent.com/HazemHany77/Portfolio/main/docs/assets/covers/selected-brazilian-ecommerce.webp" alt="Olist Brazilian e-commerce illustration in blue and green" width="100%"></a>
+<br><b><a href="https://hazemhany77.github.io/Portfolio/cases/brazilian-ecommerce.html">Brazilian E-commerce Analysis</a></b><br>Python · Retail &amp; logistics analytics
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://hazemhany77.github.io/Portfolio/cases/african-crises.html"><img src="https://raw.githubusercontent.com/HazemHany77/Data-analysis-projects/main/Excel/african-crises/screenshots/overview.png" alt="African Financial Crises preview" width="100%"></a>
+<br><b><a href="https://hazemhany77.github.io/Portfolio/cases/african-crises.html">African Financial Crises</a></b><br>Excel · Economics &amp; financial risk
+</td>
+<td width="50%" valign="top">
+<a href="https://hazemhany77.github.io/Portfolio/cases/olympics.html"><img src="https://raw.githubusercontent.com/HazemHany77/Data-analysis-projects/main/Excel/olympics/screenshots/dashboard.webp" alt="120 Years of Olympic History preview" width="100%"></a>
+<br><b><a href="https://hazemhany77.github.io/Portfolio/cases/olympics.html">120 Years of Olympic History</a></b><br>Excel · Sports analytics
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://hazemhany77.github.io/Portfolio/cases/hr-data.html"><img src="https://raw.githubusercontent.com/HazemHany77/Portfolio/main/docs/assets/covers/selected-hr-data.webp" alt="HR Data Analytics with Python" width="100%"></a>
+<br><b><a href="https://hazemhany77.github.io/Portfolio/cases/hr-data.html">HR Data Analysis</a></b><br>Python · People analytics
+</td>
+<td width="50%" valign="top">
+<a href="https://hazemhany77.github.io/Portfolio/cases/london-housing.html"><img src="https://raw.githubusercontent.com/HazemHany77/Portfolio/main/docs/assets/covers/selected-london-housing.webp" alt="Panoramic view of London housing and its skyline" width="100%"></a>
+<br><b><a href="https://hazemhany77.github.io/Portfolio/cases/london-housing.html">London Housing</a></b><br>Python · Real estate analytics
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://hazemhany77.github.io/Portfolio/cases/used-cars.html"><img src="https://raw.githubusercontent.com/HazemHany77/Portfolio/main/docs/assets/covers/selected-used-cars.webp" alt="Close-up of parked used cars" width="100%"></a>
+<br><b><a href="https://hazemhany77.github.io/Portfolio/cases/used-cars.html">Used Cars</a></b><br>Python · Market analytics
+</td>
+<td width="50%" valign="top">
+<a href="https://hazemhany77.github.io/Portfolio/cases/war-economies.html"><img src="https://raw.githubusercontent.com/HazemHany77/Portfolio/main/docs/assets/covers/selected-war-economies.jpg" alt="Illustrative model tank on currency notes" width="100%"></a>
+<br><b><a href="https://hazemhany77.github.io/Portfolio/cases/war-economies.html">War Economies</a></b><br>Python · Economic research
+</td>
+</tr>
+</table>
 
 [View all 12 project case studies](https://hazemhany77.github.io/Portfolio/#work)
 
