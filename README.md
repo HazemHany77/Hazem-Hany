@@ -1,30 +1,64 @@
-# Hi, I’m Hazem Hany 👋
+<div align="center">
 
-### Data Analyst | Economics | Python · Excel · SQL
+# Hi, I'm Hazem Hany 👋
 
-I turn raw datasets into structured analysis, clear visuals and actionable questions. My projects span customer behavior, macroeconomics, business operations and public policy.
+### DATA ANALYST · ECONOMICS · BUSINESS INTELLIGENCE
 
-[🌐 **Visit my portfolio**](https://hazemhany77.github.io/Portfolio/) · [📂 All projects](https://github.com/HazemHany77/Data-analysis-projects)
+Transforming data into clear insights for business and economic decisions.
 
-## 🛠 Analytics toolkit
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Explore%20my%20work-0E8F78?style=for-the-badge&logo=githubpages&logoColor=white)](https://hazemhany77.github.io/Portfolio/)
+[![Projects](https://img.shields.io/badge/PROJECTS-11%20case%20studies-1B3347?style=for-the-badge&logo=github&logoColor=white)](https://hazemhany77.github.io/Portfolio/#work)
 
-- **Python:** Pandas, Jupyter, Plotly, exploratory analysis and feature engineering
-- **Excel:** Power Query, Data Model, PivotTables, charts and dashboards
-- **SQL:** SQL Server, T-SQL, ERD, relational mapping, joins, CTEs and window functions
+</div>
 
-## ⭐ Featured projects
+## 👨‍💻 About me
 
-- [Customer Behavior Analysis](https://hazemhany77.github.io/Portfolio/cases/customer-behavior.html) — Customer spending patterns, campaign response, purchase channels and RFM segmentation.
-- [Global Economic Indicators](https://hazemhany77.github.io/Portfolio/cases/global-economics.html) — A cross-country view of GDP, GNI, inflation, unemployment, fiscal balances and public revenue.
-- [African Financial Crises](https://hazemhany77.github.io/Portfolio/cases/african-crises.html) — Historical macroeconomic analysis of crisis incidence, overlap, sovereign debt and regional vulnerability.
-- [120 Years of Olympic History](https://hazemhany77.github.io/Portfolio/cases/olympics.html) — Athlete participation, medal performance, event evolution and global reach across Summer and Winter Games.
-- [U.S. Gun Violence Analysis (2013–2018)](https://hazemhany77.github.io/Portfolio/cases/gun-violence.html) — Aggregate public-safety reporting trends, demographic indicators and geographic and policy comparisons.
-- [ABASIM Business | Relational Database](https://hazemhany77.github.io/Portfolio/cases/abasim-business.html) — An end-to-end SQL Server database design for a trading company, covering purchasing, inventory, orders, billing and logistics.
+I'm a Data Analyst with a background in Economics. I work across the full analytical workflow — from data cleaning and relational design to exploratory analysis, interactive reporting and communicating insights.
 
-## 📁 More work
+## ⚡ Technical toolkit
 
-[Explore all project case studies](https://hazemhany77.github.io/Portfolio/#work)
+| Area | Tools & skills |
+| :--- | :--- |
+| **Programming & analysis** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white) |
+| **Spreadsheets & BI** | ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white) ![Power Query](https://img.shields.io/badge/Power%20Query-16845B?style=flat-square) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![DAX](https://img.shields.io/badge/DAX-F2C811?style=flat-square&logoColor=black) |
+| **Database design** | ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square) ![T--SQL](https://img.shields.io/badge/T--SQL-475569?style=flat-square) ![ERD](https://img.shields.io/badge/ERD%20%26%20Mapping-53628B?style=flat-square) |
+| **Workflow** | Data cleaning · Feature engineering · Hypothesis testing · Reporting · Dashboard design · Relational data modeling |
 
-## 📄 CV
+## 🚀 Featured work
 
-Resume will be available on my portfolio when uploaded.
+<table>
+<tr>
+<td width="50%">
+<a href="https://hazemhany77.github.io/Portfolio/cases/sales-profitability.html"><img src="https://raw.githubusercontent.com/HazemHany77/Data-analysis-projects/main/Power-BI/sales-profitability/screenshots/overview.png" alt="Sales and profitability dashboard" width="100%"></a>
+<br><b><a href="https://hazemhany77.github.io/Portfolio/cases/sales-profitability.html">Sales &amp; Profitability Analysis</a></b><br>Power BI · Business intelligence
+</td>
+<td width="50%">
+<a href="https://hazemhany77.github.io/Portfolio/cases/african-crises.html"><img src="https://raw.githubusercontent.com/HazemHany77/Data-analysis-projects/main/Excel/african-crises/screenshots/overview.png" alt="African financial crises dashboard" width="100%"></a>
+<br><b><a href="https://hazemhany77.github.io/Portfolio/cases/african-crises.html">African Financial Crises</a></b><br>Excel · Macro-financial research
+</td>
+</tr>
+<tr>
+<td width="50%">
+<a href="https://hazemhany77.github.io/Portfolio/cases/olympics.html"><img src="https://raw.githubusercontent.com/HazemHany77/Data-analysis-projects/main/Excel/olympics/screenshots/dashboard.webp" alt="Olympics dashboard" width="100%"></a>
+<br><b><a href="https://hazemhany77.github.io/Portfolio/cases/olympics.html">Olympic Performance Analysis</a></b><br>Excel · Data preparation &amp; sports analytics
+</td>
+<td width="50%">
+<a href="https://hazemhany77.github.io/Portfolio/cases/abasim-business.html"><img src="https://raw.githubusercontent.com/HazemHany77/Data-analysis-projects/main/SQL/abasim-business/screenshots/erd.png" alt="ABASIM enterprise data model" width="100%"></a>
+<br><b><a href="https://hazemhany77.github.io/Portfolio/cases/abasim-business.html">ABASIM Business Database</a></b><br>SQL Server · Database design
+</td>
+</tr>
+</table>
+
+### 🔍 Explore more case studies
+
+| Python | Excel & other |
+| --- | --- |
+| [Customer Behavior Analysis](https://hazemhany77.github.io/Portfolio/cases/customer-behavior.html) | [U.S. Gun Violence Analysis](https://hazemhany77.github.io/Portfolio/cases/gun-violence.html) |
+| [Global Economic Indicators](https://hazemhany77.github.io/Portfolio/cases/global-economics.html) | [London Housing](https://hazemhany77.github.io/Portfolio/cases/london-housing.html) |
+| [HR Data Analysis](https://hazemhany77.github.io/Portfolio/cases/hr-data.html) | [Used Cars](https://hazemhany77.github.io/Portfolio/cases/used-cars.html) |
+| [War Economies](https://hazemhany77.github.io/Portfolio/cases/war-economies.html) | [All project case studies](https://hazemhany77.github.io/Portfolio/#work) |
+
+## 📄 Resume
+
+[Visit my portfolio and CV section](https://hazemhany77.github.io/Portfolio/#resume)
+
