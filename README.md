@@ -29,45 +29,35 @@ I'm a Data Analyst with a background in Economics. My projects turn business, ec
 <table>
 <tr>
 <td width="50%">
-<a href="https://hazemhany77.github.io/Portfolio/cases/sales-profitability.html"><img src="https://raw.githubusercontent.com/HazemHany77/Data-analysis-projects/main/Power-BI/sales-profitability/screenshots/overview.png" alt="Sales and profitability dashboard" width="100%"></a>
-<br><b><a href="https://hazemhany77.github.io/Portfolio/cases/sales-profitability.html">Sales &amp; Profitability Analysis</a></b><br>Power BI · Business intelligence
+<a href="https://hazemhany77.github.io/Portfolio/cases/customer-behavior.html"><img src="https://raw.githubusercontent.com/HazemHany77/Data-analysis-projects/main/Python/customer-behavior/screenshots/presentation-cover.png" alt="Customer Behavior &amp; Segmentation" width="100%"></a>
+<br><b><a href="https://hazemhany77.github.io/Portfolio/cases/customer-behavior.html">Customer Behavior &amp; Segmentation</a></b><br>Python · Marketing &amp; RFM analysis
 </td>
 <td width="50%">
-<a href="https://hazemhany77.github.io/Portfolio/cases/african-crises.html"><img src="https://raw.githubusercontent.com/HazemHany77/Data-analysis-projects/main/Excel/african-crises/screenshots/overview.png" alt="African financial crises dashboard" width="100%"></a>
-<br><b><a href="https://hazemhany77.github.io/Portfolio/cases/african-crises.html">African Financial Crises</a></b><br>Excel · Macro-financial research
-</td>
-</tr>
-<tr>
-<td width="50%">
-<a href="https://hazemhany77.github.io/Portfolio/cases/olympics.html"><img src="https://raw.githubusercontent.com/HazemHany77/Data-analysis-projects/main/Excel/olympics/screenshots/dashboard.webp" alt="Olympics dashboard" width="100%"></a>
-<br><b><a href="https://hazemhany77.github.io/Portfolio/cases/olympics.html">Olympic Performance Analysis</a></b><br>Excel · Data preparation &amp; sports analytics
-</td>
-<td width="50%">
-<a href="https://hazemhany77.github.io/Portfolio/cases/abasim-business.html"><img src="https://raw.githubusercontent.com/HazemHany77/Data-analysis-projects/main/SQL/abasim-business/screenshots/erd.png" alt="ABASIM enterprise data model" width="100%"></a>
-<br><b><a href="https://hazemhany77.github.io/Portfolio/cases/abasim-business.html">ABASIM Business Database</a></b><br>SQL Server · Database design
+<a href="https://hazemhany77.github.io/Portfolio/cases/global-economics.html"><img src="https://raw.githubusercontent.com/HazemHany77/Portfolio/main/docs/assets/covers/global-economics.png" alt="Global Economic Indicators" width="100%"></a>
+<br><b><a href="https://hazemhany77.github.io/Portfolio/cases/global-economics.html">Global Economic Indicators</a></b><br>Python · Macroeconomic analysis
 </td>
 </tr>
 <tr>
 <td width="50%">
-<a href="https://hazemhany77.github.io/Portfolio/cases/customer-behavior.html"><img src="https://raw.githubusercontent.com/HazemHany77/Data-analysis-projects/main/Python/customer-behavior/screenshots/presentation-cover.png" alt="Customer Personality Analysis PowerPoint cover" width="100%"></a>
-<br><b><a href="https://hazemhany77.github.io/Portfolio/cases/customer-behavior.html">Customer Behavior &amp; Segmentation</a></b><br>Python · RFM &amp; campaign analysis · 23-slide presentation
+<a href="https://hazemhany77.github.io/Portfolio/cases/gun-violence.html"><img src="https://raw.githubusercontent.com/HazemHany77/Data-analysis-projects/main/Excel/gun-violence/screenshots/overview.webp" alt="U.S. Gun Violence Analysis" width="100%"></a>
+<br><b><a href="https://hazemhany77.github.io/Portfolio/cases/gun-violence.html">U.S. Gun Violence Analysis</a></b><br>Excel · Public policy analytics
 </td>
 <td width="50%">
-<a href="https://hazemhany77.github.io/Portfolio/cases/brazilian-ecommerce.html"><img src="https://raw.githubusercontent.com/HazemHany77/Data-analysis-projects/main/Python/brazilian-ecommerce/screenshots/preview.png" alt="Brazilian e-commerce delivery, review and payment distributions" width="100%"></a>
-<br><b><a href="https://hazemhany77.github.io/Portfolio/cases/brazilian-ecommerce.html">Brazilian E-commerce Analysis</a></b><br>Python · Retail &amp; logistics analytics
+<a href="https://hazemhany77.github.io/Portfolio/cases/abasim-business.html"><img src="https://raw.githubusercontent.com/HazemHany77/Data-analysis-projects/main/SQL/abasim-business/screenshots/erd.png" alt="Real-World Business Database" width="100%"></a>
+<br><b><a href="https://hazemhany77.github.io/Portfolio/cases/abasim-business.html">Real-World Business Database</a></b><br>SQL Server · Relational database design
 </td>
 </tr>
 </table>
 
-### 🔍 Explore more case studies
+### 🔍 More projects
 
-| Python | Excel, Power BI & SQL |
+| Python | Excel & Power BI |
 | --- | --- |
-| [Global Economic Indicators](https://hazemhany77.github.io/Portfolio/cases/global-economics.html) | [U.S. Gun Violence Analysis](https://hazemhany77.github.io/Portfolio/cases/gun-violence.html) |
-| [London Housing](https://hazemhany77.github.io/Portfolio/cases/london-housing.html) | [African Financial Crises](https://hazemhany77.github.io/Portfolio/cases/african-crises.html) |
-| [HR Data Analysis](https://hazemhany77.github.io/Portfolio/cases/hr-data.html) | [Olympics](https://hazemhany77.github.io/Portfolio/cases/olympics.html) |
-| [Used Cars](https://hazemhany77.github.io/Portfolio/cases/used-cars.html) | [Sales & Profitability](https://hazemhany77.github.io/Portfolio/cases/sales-profitability.html) |
-| [War Economies](https://hazemhany77.github.io/Portfolio/cases/war-economies.html) | [ABASIM Business Database](https://hazemhany77.github.io/Portfolio/cases/abasim-business.html) |
+| [Brazilian E-commerce Analysis](https://hazemhany77.github.io/Portfolio/cases/brazilian-ecommerce.html) | [African Financial Crises](https://hazemhany77.github.io/Portfolio/cases/african-crises.html) |
+| [London Housing](https://hazemhany77.github.io/Portfolio/cases/london-housing.html) | [Olympics](https://hazemhany77.github.io/Portfolio/cases/olympics.html) |
+| [HR Data Analysis](https://hazemhany77.github.io/Portfolio/cases/hr-data.html) | [Sales & Profitability](https://hazemhany77.github.io/Portfolio/cases/sales-profitability.html) |
+| [Used Cars](https://hazemhany77.github.io/Portfolio/cases/used-cars.html) | |
+| [War Economies](https://hazemhany77.github.io/Portfolio/cases/war-economies.html) | |
 
 [View all 12 project case studies](https://hazemhany77.github.io/Portfolio/#work)
 
